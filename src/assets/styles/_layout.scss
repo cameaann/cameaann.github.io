@@ -30,7 +30,7 @@ header {
 	display: flex;
 	align-items: center;
 	justify-content: space-around;
-	border-bottom: 1px solid $borderColor;
+	// border-bottom: 1px solid $borderColor;
 }
 
 .logobox {
@@ -79,7 +79,7 @@ li>a {
 section {
 	width: 110rem;
 	margin: 0rem auto;
-	padding: 5rem 0;
+	padding: 4rem 0;
 
 }
 
@@ -95,23 +95,33 @@ h1 {
 	list-style: none;
 	display: flex;
 	align-items: center;
+	font-size: 1.6rem;
 
 	&>li {
-		border: 1px solid $borderColor2;
-		margin-right: 2rem;
+		// border: 1px solid $borderColor2;
+		margin-right: 0rem;
 	}
 }
+ul.contacts{
+	padding:0;
+}
 
-.contact-icon>i {
+.contact-icon {
 	font-size: 3rem;
+	color: #0A66C2;
+	margin-right: 1rem;
+}
 
-	&.linked {
-		color: #0A66C2;
-	}
-
-	&.mail {
-		color: red;
-	}
+.email{
+	display: flex;
+	align-items: center;
+}
+.email>.fa-copy, .fa-check{
+	margin-left: 1rem;
+	cursor: pointer;
+}
+#about{
+	padding: 0;
 }
 
 
@@ -183,13 +193,16 @@ h1 {
 		display: block;
 		margin-inline-end: 2rem;
 	}
+	.mobile-menu-btn>i{
+		font-size: 1.8rem;
+	}
 
 	.nav {
 		display: none;
 	}
 
 	header {
-		justify-content: space-evenly;
+		justify-content: space-between;
 	}
 
 	.contacts {
